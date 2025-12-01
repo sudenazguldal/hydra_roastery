@@ -1,0 +1,811 @@
+<!doctype html>
+<html class="no-js" lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Hydra Roastery - Admin</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" type="image/x-icon" href="img/favicon.ico">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="css/dripicons.css">
+    <link rel="stylesheet" href="css/slick.css">
+    <link rel="stylesheet" href="css/meanmenu.css">
+    <link rel="stylesheet" href="css/default.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header class="header-area header-three">
+        <div id="header-sticky" class="menu-area">
+            <div class="container">
+                <div class="second-menu">
+                    <div class="row align-items-center">
+                        <div class="col-xl-2 col-lg-2">
+                            <div class="logo">
+                                <a href="index.html"><img src="img/logo/logo.png" alt="logo"></a>
+                            </div>
+                        </div>
+                        <div class="col-xl-8 col-lg-8">
+                            <div class="main-menu text-right text-xl-right">
+                                <nav id="mobile-menu">
+                                    <ul>
+                                        <li><a href="index.html">Ana Sayfa</a></li>
+                                        <li><a href="about.html">Hakkımızda</a></li>
+                                        <li><a href="mission.html">Misyon & Vizyon</a></li>
+                                        <li class="has-sub">
+                                            <a href="services.html">Birimlerimiz</a>
+                                            <ul class="submenu">
+                                                <li><a href="services-kavurma.html">Kavurma Atölyesi</a></li>
+                                                <li><a href="services-tadim.html">Tadım Laboratuvarı</a></li>
+                                                <li><a href="services-bea.html">Barista Eğitim Alanı</a></li>
+                                            </ul>
+                                        </li>
+                                        <li class="has-sub">
+                                            <a href="shop.html">Mağaza</a>
+                                            <ul class="submenu">
+                                                <li class="has-sub">
+                                                    <a href="shop.html">Kahvelerimiz <i class="fas fa-angle-right" style="float: right; margin-top: 4px; font-size: 12px;"></i></a>
+                                                    <ul class="submenu">
+                                                        <li><a href="shop-filtre.html">Filtre Kahveler</a></li>
+                                                        <li><a href="shop-espresso.html">Espresso Blend</a></li>
+                                                        <li><a href="shop-signature.html">İmza Tatlarımız</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li><a href="shop-ekipmanlar.html">Ekipmanlar</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="blog.html">Duyurular</a></li>
+                                        <li><a href="contact.html">İletişim</a></li>
+                                    </ul>
+                                </nav>
+                            </div>
+                        </div>
+                        <div class="col-xl-2 col-lg-2 text-right d-none d-lg-block mt-15 mb-15 text-right text-xl-right">
+                            <div class="login">
+                                <ul>
+                                    <li>
+                                        <div class="second-header-btn">
+                                            <a href="shop.html" class="btn">Sipariş Ver</a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="mobile-menu"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url(img/bg/bdrc-bg.jpg); background-color: #2c2c2c; background-blend-mode: multiply;">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-xl-12 col-lg-12">
+                        <div class="breadcrumb-wrap text-center">
+                            <div class="breadcrumb-title">
+                                <h2>Yönetici Paneli</h2>
+                                <p style="color: #ccc;">Hoşgeldiniz, Admin.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="shop-area pt-100 pb-100 p-relative" style="background: #f4f7f9;">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3 col-md-12">
+                        <div class="sidebar-widget" style="background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.05);">
+                            <div class="widget widget_categories mb-0">
+                                <h4 class="widget-title" style="border-bottom: 2px solid #976986; padding-bottom: 10px;">Menü</h4>
+                               <ul class="cat__list">
+    <li><a href="admin.html" style="color: #976986; font-weight: 700;"><i class="fas fa-box mr-2"></i> Ürün Listesi</a></li>
+    <li><a href="admin-product-add.html"><i class="fas fa-plus-circle mr-2"></i> Yeni Ürün Ekle</a></li>
+    <li><a href="admin-blog-add.html"><i class="fas fa-bullhorn mr-2"></i> Yeni Duyuru Ekle</a></li>
+    <li><a href="index.html"><i class="fas fa-sign-out-alt mr-2"></i> Çıkış Yap</a></li>
+</ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-9 col-md-12">
+                        <div class="admin-content" style="background: #fff; padding: 40px; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.05);">
+
+                            <div class="row align-items-center mb-30">
+                                <div class="col-md-6">
+                                    <h3 style="margin: 0; color: #2c2c2c;">Ürün Yönetimi</h3>
+                                </div>
+                                <div class="col-md-6 text-right">
+                                    <a href="admin-product-add.html" class="btn ss-btn" style="background: #27ae61; color: #fff; padding: 10px 20px; font-size: 14px; border-radius: 5px;">+ Yeni Ekle</a>
+                                </div>
+                            </div>
+
+                            <div class="table-responsive">
+                                <table class="table admin-table" style="background: #fff; border-radius: 10px; overflow: hidden; border-collapse: separate; border-spacing: 0 10px;">
+                                    <thead>
+                                        <tr style="background: #f8f9fa; color: #2c2c2c;">
+                                            <th style="padding: 20px; border: none;">Görsel</th>
+                                            <th style="padding: 20px; border: none;">Ürün Adı</th>
+                                            <th style="padding: 20px; border: none;">Kategori</th>
+                                            <th style="padding: 20px; border: none;">Fiyat</th>
+                                            <th style="padding: 20px; border: none;">Stok</th>
+                                            <th style="padding: 20px; border: none; text-align: right;">İşlemler</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+
+                                        <tr>
+                                            <td style="vertical-align: middle; padding: 15px;"><img src="img/products/coffee5.png" style="width: 60px; height: 60px; object-fit: cover; border-radius: 8px; border: 1px solid #eee;"></td>
+                                            <td style="vertical-align: middle; font-weight: 600; color: #2c2c2c;">Hydra Berry Blast</td>
+                                            <td style="vertical-align: middle;"><span class="badge badge-soft-purple" style="background: #fdf2f8; color: #976986; padding: 5px 10px;">Signature Blend</span></td>
+                                            <td style="vertical-align: middle; font-weight: 700;">350 ₺</td>
+                                            <td style="vertical-align: middle; border: none;"><span style="color: #c0b705; font-weight: 600;">19 Adet</span></td>
+                                            <td style="vertical-align: middle; text-align: right; white-space: nowrap;">
+                                                <button class="btn btn-sm" data-bs-toggle="modal" data-bs-target="#editProduct1" style="background: #fff; border: 1px solid #976986; color: #976986; margin-right: 5px;"><i class="fas fa-edit"></i> Düzenle</button>
+                                                <button class="btn btn-sm" style="background: #fff; border: 1px solid #e74c3c; color: #e74c3c;"><i class="fas fa-trash"></i> Sil</button>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td style="vertical-align: middle; padding: 15px;"><img src="img/products/coffee2.png" style="width: 60px; height: 60px; object-fit: cover; border-radius: 8px; border: 1px solid #eee;"></td>
+                                            <td style="vertical-align: middle; font-weight: 600; color: #2c2c2c;">Midnight Blue</td>
+                                            <td style="vertical-align: middle;"><span class="badge badge-soft-dark" style="background: #eef2f5; color: #2c3e50; padding: 5px 10px;">Espresso Roast</span></td>
+                                            <td style="vertical-align: middle; font-weight: 700;">320 ₺</td>
+                                            <td style="vertical-align: middle; border: none;"><span style="color: #27ae61; font-weight: 600;">33 Adet</span></td>
+                                            <td style="vertical-align: middle; text-align: right; white-space: nowrap;">
+                                                <button class="btn btn-sm" data-bs-toggle="modal" data-bs-target="#editProduct2" style="background: #fff; border: 1px solid #976986; color: #976986; margin-right: 5px;"><i class="fas fa-edit"></i> Düzenle</button>
+                                                <button class="btn btn-sm" style="background: #fff; border: 1px solid #e74c3c; color: #e74c3c;"><i class="fas fa-trash"></i> Sil</button>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td style="vertical-align: middle; padding: 15px;"><img src="img/products/coffee1.png" style="width: 60px; height: 60px; object-fit: cover; border-radius: 8px; border: 1px solid #eee;"></td>
+                                            <td style="vertical-align: middle; font-weight: 600; color: #2c2c2c;">Colombia Huila</td>
+                                            <td style="vertical-align: middle;"><span class="badge badge-soft-brown" style="background: #fff4e6; color: #d35400; padding: 5px 10px;">Single Origin</span></td>
+                                            <td style="vertical-align: middle; font-weight: 700;">290 ₺</td>
+                                            <td style="vertical-align: middle; border: none;"><span style="color: #27ae61; font-weight: 600;">48 Adet</span></td>
+                                            <td style="vertical-align: middle; text-align: right; white-space: nowrap;">
+                                                <button class="btn btn-sm" data-bs-toggle="modal" data-bs-target="#editProduct3" style="background: #fff; border: 1px solid #976986; color: #976986; margin-right: 5px;"><i class="fas fa-edit"></i> Düzenle</button>
+                                                <button class="btn btn-sm" style="background: #fff; border: 1px solid #e74c3c; color: #e74c3c;"><i class="fas fa-trash"></i> Sil</button>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td style="vertical-align: middle; padding: 15px;"><img src="img/products/coffee4.png" style="width: 60px; height: 60px; object-fit: cover; border-radius: 8px; border: 1px solid #eee;"></td>
+                                            <td style="vertical-align: middle; font-weight: 600; color: #2c2c2c;">Kenya AA Top</td>
+                                            <td style="vertical-align: middle;"><span class="badge badge-soft-red" style="background: #fff0f3; color: #c0392b; padding: 5px 10px;">Filtre Kahve</span></td>
+                                            <td style="vertical-align: middle; font-weight: 700;">380 ₺</td>
+                                            <td style="vertical-align: middle; border: none;"><span style="color: #27ae61; font-weight: 600;">59 Adet</span></td>
+                                            <td style="vertical-align: middle; text-align: right; white-space: nowrap;">
+                                                <button class="btn btn-sm" data-bs-toggle="modal" data-bs-target="#editProduct4" style="background: #fff; border: 1px solid #976986; color: #976986; margin-right: 5px;"><i class="fas fa-edit"></i> Düzenle</button>
+                                                <button class="btn btn-sm" style="background: #fff; border: 1px solid #e74c3c; color: #e74c3c;"><i class="fas fa-trash"></i> Sil</button>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td style="vertical-align: middle; padding: 15px;"><img src="img/products/coffee3.png" style="width: 60px; height: 60px; object-fit: cover; border-radius: 8px; border: 1px solid #eee;"></td>
+                                            <td style="vertical-align: middle; font-weight: 600; color: #2c2c2c;">Guatemala Antigua</td>
+                                            <td style="vertical-align: middle;"><span class="badge badge-soft-brown" style="background: #fff4e6; color: #d35400; padding: 5px 10px;">Single Origin</span></td>
+                                            <td style="vertical-align: middle; font-weight: 700;">310 ₺</td>
+                                            <td style="vertical-align: middle; border: none;"><span style="color: #e74c3c; font-weight: 600;">3 Adet</span></td>
+                                            <td style="vertical-align: middle; text-align: right; white-space: nowrap;">
+                                                <button class="btn btn-sm" data-bs-toggle="modal" data-bs-target="#editProduct5" style="background: #fff; border: 1px solid #976986; color: #976986; margin-right: 5px;"><i class="fas fa-edit"></i> Düzenle</button>
+                                                <button class="btn btn-sm" style="background: #fff; border: 1px solid #e74c3c; color: #e74c3c;"><i class="fas fa-trash"></i> Sil</button>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td style="vertical-align: middle; padding: 15px;"><img src="img/products/coffee6.png" style="width: 60px; height: 60px; object-fit: cover; border-radius: 8px; border: 1px solid #eee;"></td>
+                                            <td style="vertical-align: middle; font-weight: 600; color: #2c2c2c;">Sumatra Mandheling</td>
+                                            <td style="vertical-align: middle;"><span class="badge badge-soft-dark" style="background: #eef2f5; color: #2c3e50; padding: 5px 10px;">Dark Roast</span></td>
+                                            <td style="vertical-align: middle; font-weight: 700;">300 ₺</td>
+                                            <td style="vertical-align: middle; border: none;"><span style="color: #27ae61; font-weight: 600;">29 Adet</span></td>
+                                            <td style="vertical-align: middle; text-align: right; white-space: nowrap;">
+                                                <button class="btn btn-sm" data-bs-toggle="modal" data-bs-target="#editProduct6" style="background: #fff; border: 1px solid #976986; color: #976986; margin-right: 5px;"><i class="fas fa-edit"></i> Düzenle</button>
+                                                <button class="btn btn-sm" style="background: #fff; border: 1px solid #e74c3c; color: #e74c3c;"><i class="fas fa-trash"></i> Sil</button>
+                                            </td>
+                                        </tr>
+
+                                        
+
+                                        <tr>
+                                            <td style="vertical-align: middle; padding: 15px;"><img src="img/products/v60-1.webp" style="width: 60px; height: 60px; object-fit: contain; border-radius: 8px; border: 1px solid #eee; padding: 5px;"></td>
+                                            <td style="vertical-align: middle; font-weight: 600; color: #2c2c2c;">Hario V60 Set</td>
+                                            <td style="vertical-align: middle;"><span class="badge badge-soft-blue" style="background: #e3f2fd; color: #3498db; padding: 5px 10px;">Ekipman</span></td>
+                                            <td style="vertical-align: middle; font-weight: 700;">2.199 ₺</td>
+                                            <td style="vertical-align: middle; border: none;"><span style="color: #27ae61; font-weight: 600;">10 Adet</span></td>
+                                            <td style="vertical-align: middle; text-align: right; white-space: nowrap;">
+                                                <button class="btn btn-sm" data-bs-toggle="modal" data-bs-target="#editProduct8" style="background: #fff; border: 1px solid #976986; color: #976986; margin-right: 5px;"><i class="fas fa-edit"></i> Düzenle</button>
+                                                <button class="btn btn-sm" style="background: #fff; border: 1px solid #e74c3c; color: #e74c3c;"><i class="fas fa-trash"></i> Sil</button>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td style="vertical-align: middle; padding: 15px;"><img src="img/products/chemex4.jpg" style="width: 60px; height: 60px; object-fit: contain; border-radius: 8px; border: 1px solid #eee; padding: 5px;"></td>
+                                            <td style="vertical-align: middle; font-weight: 600; color: #2c2c2c;">Chemex 6 Cups</td>
+                                            <td style="vertical-align: middle;"><span class="badge badge-soft-blue" style="background: #e3f2fd; color: #3498db; padding: 5px 10px;">Ekipman</span></td>
+                                            <td style="vertical-align: middle; font-weight: 700;">2.799 ₺</td>
+                                            <td style="vertical-align: middle; border: none;"><span style="color: #e74c3c; font-weight: 600;">3 Adet</span></td>
+                                            <td style="vertical-align: middle; text-align: right; white-space: nowrap;">
+                                                <button class="btn btn-sm" data-bs-toggle="modal" data-bs-target="#editProduct9" style="background: #fff; border: 1px solid #976986; color: #976986; margin-right: 5px;"><i class="fas fa-edit"></i> Düzenle</button>
+                                                <button class="btn btn-sm" style="background: #fff; border: 1px solid #e74c3c; color: #e74c3c;"><i class="fas fa-trash"></i> Sil</button>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td style="vertical-align: middle; padding: 15px;"><img src="img/products/mokapot1.jpg" style="width: 60px; height: 60px; object-fit: contain; border-radius: 8px; border: 1px solid #eee; padding: 5px;"></td>
+                                            <td style="vertical-align: middle; font-weight: 600; color: #2c2c2c;">Bialetti Moka Pot</td>
+                                            <td style="vertical-align: middle;"><span class="badge badge-soft-blue" style="background: #e3f2fd; color: #3498db; padding: 5px 10px;">Ekipman</span></td>
+                                            <td style="vertical-align: middle; font-weight: 700;">2.299 ₺</td>
+                                            <td style="vertical-align: middle; border: none;"><span style="color: #27ae61; font-weight: 600;">8 Adet</span></td>
+                                            <td style="vertical-align: middle; text-align: right; white-space: nowrap;">
+                                                <button class="btn btn-sm" data-bs-toggle="modal" data-bs-target="#editProduct10" style="background: #fff; border: 1px solid #976986; color: #976986; margin-right: 5px;"><i class="fas fa-edit"></i> Düzenle</button>
+                                                <button class="btn btn-sm" style="background: #fff; border: 1px solid #e74c3c; color: #e74c3c;"><i class="fas fa-trash"></i> Sil</button>
+                                            </td>
+                                        </tr>
+
+                                    </tbody>
+                                </table>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+   <!-- footer -->
+        <footer class="footer-bg footer-p" style="background: #976986; color: #ccc;">
+            <div class="footer-top pt-90 pb-40" style="background-color: #976986; ">
+                <div class="container">
+                    <div class="row justify-content-between">
+        
+                        <div class="col-xl-4 col-lg-4 col-sm-6">
+                            <div class="footer-widget mb-30">
+                                <div class="f-widget-title mb-30">
+                                    <img src="img/logo/logo.png" alt="Hydra Roastery" style="max-width: 150px;">
+                                </div>
+                                <div class="f-contact">
+                                    <ul>
+                                        <li>
+                                            <i class="icon fal fa-phone"></i>
+                                            <span>0212 123 45 67<br>0532 000 00 00</span>
+                                        </li>
+                                        <li><i class="icon fal fa-envelope"></i>
+                                            <span>
+                                                <a href="mailto:info@hydraroastery.com">info@hydraroastery.com</a>
+                                                <br>
+                                                <a href="mailto:siparis@hydraroastery.com">siparis@hydraroastery.com</a>
+                                            </span>
+                                        </li>
+                                        <li>
+                                            <i class="icon fal fa-map-marker-check"></i>
+                                            <span>Caferağa Mah. Moda Cad.<br> No: 12/A Kadıköy/İstanbul</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+        
+                        <div class="col-xl-2 col-lg-2 col-sm-6">
+                            <div class="footer-widget mb-30">
+                                <div class="f-widget-title">
+                                    <h2>Hızlı Erişim</h2>
+                                </div>
+                                <div class="footer-link">
+                                    <ul>
+                                        <li><a href="index.html">Ana Sayfa</a></li>
+                                        <li><a href="about.html">Hakkımızda</a></li>
+                                        <li><a href="shop.html">Online Mağaza</a></li>
+                                        <li><a href="blog.html">Duyurular</a></li>
+                                        <li><a href="contact.html">İletişim</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+        
+                        <div class="col-xl-6 col-lg-6 col-sm-6">
+                            <div class="footer-widget mb-30">
+                                <div class="f-widget-title">
+                                    <h2>Şikayet ve Öneri Kutusu</h2>
+                                </div>
+                                <div class="footer-link">
+                                    <p style="color: #ffdbf2; font-size: 14px; margin-bottom: 15px;">Görüşleriniz bizim için
+                                        değerlidir. Mesajınız doğrudan müşteri ilişkileri birimine iletilecektir.</p>
+        
+                                    <form action="#" method="post" style="position: relative;">
+                                        <div class="row">
+                                            <div class="col-lg-6 mb-2">
+                                                <input type="text" placeholder="Konu Başlığı"
+                                                    style="width: 100%; padding: 10px; border: none; border-radius: 5px;">
+                                            </div>
+                                            <div class="col-lg-6 mb-2">
+                                                <input type="email" placeholder="E-posta Adresiniz"
+                                                    style="width: 100%; padding: 10px; border: none; border-radius: 5px;">
+                                            </div>
+                                            <div class="col-lg-12 mb-2">
+                                                <textarea placeholder="Mesajınız..."
+                                                    style="width: 100%; padding: 10px; border: none; border-radius: 5px; height: 80px;"></textarea>
+                                            </div>
+                                            <div class="col-lg-12">
+                                                <button type="button" class="btn ss-btn"
+                                                
+                                                    style="background: #2c2c2c; color: #fff; padding: 10px 30px; border-radius: 5px; font-size: 14px;">Gönder</button>
+                                            </div>
+                                        </div>
+                                    </form>
+        
+                                </div>
+                            </div>
+                        </div>
+        
+                    </div>
+                </div>
+            </div>
+        
+            <div class="copyright-wrap" style="background: #7a526b; padding: 20px 0;">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-lg-6">
+                            Copyright © 2025 HYDRA ROASTERY. Tüm hakları saklıdır.
+                        </div>
+                        <div class="col-lg-6 text-right text-xl-right">
+                            <div class="footer-social" style="color: #fff; opacity: 0.8;">
+                                Tasarım ve Kodlama: <strong style="color: #fff; text-decoration: underline;">SUDENAZ GÜLDAL</strong>
+                            </div>
+                        </div>
+        
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- footer-end -->
+
+    <!-- footer-end -->
+
+    <div class="modal fade" id="editProduct1" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+            <div class="modal-content" style="border-radius: 15px; border: none; overflow: hidden;">
+                <div class="modal-header" style="background: #976986; color: #fff; padding: 20px 30px;">
+                    <h5 class="modal-title" style="color: #fff; font-weight: 600;"><i class="fas fa-edit mr-2"></i> Ürün Düzenle: Hydra Berry Blast</h5>
+                    <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close" style="color: #fff; opacity: 1;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" style="padding: 40px; background: #f9f9f9;">
+                    <form>
+                        <div class="row">
+                            <div class="col-lg-4 text-center">
+                                <label style="font-weight: 600; color: #555; display: block; text-align: left;">Ürün Görseli</label>
+                                <div style="position: relative; width: 100%; height: 200px; border: 2px dashed #ddd; border-radius: 10px; background: #fff; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                    <img src="img/products/coffee5.png" alt="current" style="width: 100%; height: 100%; object-fit: cover;">
+                                    <div style="position: absolute; bottom: 0; left: 0; width: 100%; background: rgba(0,0,0,0.6); color: #fff; padding: 5px; font-size: 12px;">Değiştir</div>
+                                </div>
+                            </div>
+                            <div class="col-lg-8">
+                                <div class="form-group mb-20">
+                                    <label style="font-weight: 600; color: #555;">Ürün Adı</label>
+                                    <input type="text" value="Hydra Berry Blast" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-20">
+                                        <label style="font-weight: 600; color: #555;">Fiyat (₺)</label>
+                                        <input type="text" value="350" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                    </div>
+                                    <div class="col-md-6 mb-20">
+                                        <label style="font-weight: 600; color: #555;">Stok Adedi</label>
+                                        <input type="number"  min="0" value="19" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer" style="background: #fff; padding: 20px 30px; border-top: 1px solid #eee;">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" style="background: #ccc; border: none; color: #333; margin-right: 10px;">İptal</button>
+                    <button type="button" class="btn btn-primary" style="background: #976986; border: none;">Değişiklikleri Kaydet</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="editProduct2" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+            <div class="modal-content" style="border-radius: 15px; border: none; overflow: hidden;">
+                <div class="modal-header" style="background: #976986; color: #fff; padding: 20px 30px;">
+                    <h5 class="modal-title" style="color: #fff; font-weight: 600;"><i class="fas fa-edit mr-2"></i> Ürün Düzenle: Midnight Blue</h5>
+                    <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close" style="color: #fff; opacity: 1;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" style="padding: 40px; background: #f9f9f9;">
+                    <form>
+                        <div class="row">
+                            <div class="col-lg-4 text-center">
+                                <label style="font-weight: 600; color: #555; display: block; text-align: left;">Ürün Görseli</label>
+                                <div style="position: relative; width: 100%; height: 200px; border: 2px dashed #ddd; border-radius: 10px; background: #fff; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                    <img src="img/products/coffee2.png" alt="current" style="width: 100%; height: 100%; object-fit: cover;">
+                                    <div style="position: absolute; bottom: 0; left: 0; width: 100%; background: rgba(0,0,0,0.6); color: #fff; padding: 5px; font-size: 12px;">Değiştir</div>
+                                </div>
+                            </div>
+                            <div class="col-lg-8">
+                                <div class="form-group mb-20">
+                                    <label style="font-weight: 600; color: #555;">Ürün Adı</label>
+                                    <input type="text" value="Midnight Blue" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-20">
+                                        <label style="font-weight: 600; color: #555;">Fiyat (₺)</label>
+                                        <input type="text" value="320" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                    </div>
+                                    <div class="col-md-6 mb-20">
+                                        <label style="font-weight: 600; color: #555;">Stok Adedi</label>
+                                        <input type="number"  min="0" value="33" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer" style="background: #fff; padding: 20px 30px; border-top: 1px solid #eee;">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" style="background: #ccc; border: none; color: #333; margin-right: 10px;">İptal</button>
+                    <button type="button" class="btn btn-primary" style="background: #976986; border: none;">Değişiklikleri Kaydet</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="editProduct3" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+            <div class="modal-content" style="border-radius: 15px; border: none; overflow: hidden;">
+                <div class="modal-header" style="background: #976986; color: #fff; padding: 20px 30px;">
+                    <h5 class="modal-title" style="color: #fff; font-weight: 600;"><i class="fas fa-edit mr-2"></i> Ürün Düzenle: Colombia Huila</h5>
+                    <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close" style="color: #fff; opacity: 1;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" style="padding: 40px; background: #f9f9f9;">
+                    <form>
+                        <div class="row">
+                            <div class="col-lg-4 text-center">
+                                <label style="font-weight: 600; color: #555; display: block; text-align: left;">Ürün Görseli</label>
+                                <div style="position: relative; width: 100%; height: 200px; border: 2px dashed #ddd; border-radius: 10px; background: #fff; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                    <img src="img/products/coffee1.png" alt="current" style="width: 100%; height: 100%; object-fit: cover;">
+                                    <div style="position: absolute; bottom: 0; left: 0; width: 100%; background: rgba(0,0,0,0.6); color: #fff; padding: 5px; font-size: 12px;">Değiştir</div>
+                                </div>
+                            </div>
+                            <div class="col-lg-8">
+                                <div class="form-group mb-20">
+                                    <label style="font-weight: 600; color: #555;">Ürün Adı</label>
+                                    <input type="text" value="Colombia Huila" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-20">
+                                        <label style="font-weight: 600; color: #555;">Fiyat (₺)</label>
+                                        <input type="text" value="290" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                    </div>
+                                    <div class="col-md-6 mb-20">
+                                        <label style="font-weight: 600; color: #555;">Stok Adedi</label>
+                                        <input type="number"  min="0" value="48" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer" style="background: #fff; padding: 20px 30px; border-top: 1px solid #eee;">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" style="background: #ccc; border: none; color: #333; margin-right: 10px;">İptal</button>
+                    <button type="button" class="btn btn-primary" style="background: #976986; border: none;">Değişiklikleri Kaydet</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="editProduct4" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+            <div class="modal-content" style="border-radius: 15px; border: none; overflow: hidden;">
+                <div class="modal-header" style="background: #976986; color: #fff; padding: 20px 30px;">
+                    <h5 class="modal-title" style="color: #fff; font-weight: 600;"><i class="fas fa-edit mr-2"></i> Ürün Düzenle: Kenya AA Top</h5>
+                    <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close" style="color: #fff; opacity: 1;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" style="padding: 40px; background: #f9f9f9;">
+                    <form>
+                        <div class="row">
+                            <div class="col-lg-4 text-center">
+                                <label style="font-weight: 600; color: #555; display: block; text-align: left;">Ürün Görseli</label>
+                                <div style="position: relative; width: 100%; height: 200px; border: 2px dashed #ddd; border-radius: 10px; background: #fff; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                    <img src="img/products/coffee4.png" alt="current" style="width: 100%; height: 100%; object-fit: cover;">
+                                    <div style="position: absolute; bottom: 0; left: 0; width: 100%; background: rgba(0,0,0,0.6); color: #fff; padding: 5px; font-size: 12px;">Değiştir</div>
+                                </div>
+                            </div>
+                            <div class="col-lg-8">
+                                <div class="form-group mb-20">
+                                    <label style="font-weight: 600; color: #555;">Ürün Adı</label>
+                                    <input type="text" value="Kenya AA Top" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-20">
+                                        <label style="font-weight: 600; color: #555;">Fiyat (₺)</label>
+                                        <input type="text" value="380" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                    </div>
+                                    <div class="col-md-6 mb-20">
+                                        <label style="font-weight: 600; color: #555;">Stok Adedi</label>
+                                        <input type="number" min="0" value="59" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer" style="background: #fff; padding: 20px 30px; border-top: 1px solid #eee;">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" style="background: #ccc; border: none; color: #333; margin-right: 10px;">İptal</button>
+                    <button type="button" class="btn btn-primary" style="background: #976986; border: none;">Değişiklikleri Kaydet</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="editProduct5" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+            <div class="modal-content" style="border-radius: 15px; border: none; overflow: hidden;">
+                <div class="modal-header" style="background: #976986; color: #fff; padding: 20px 30px;">
+                    <h5 class="modal-title" style="color: #fff; font-weight: 600;"><i class="fas fa-edit mr-2"></i> Ürün Düzenle: Guatemala Antigua</h5>
+                    <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close" style="color: #fff; opacity: 1;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" style="padding: 40px; background: #f9f9f9;">
+                    <form>
+                        <div class="row">
+                            <div class="col-lg-4 text-center">
+                                <label style="font-weight: 600; color: #555; display: block; text-align: left;">Ürün Görseli</label>
+                                <div style="position: relative; width: 100%; height: 200px; border: 2px dashed #ddd; border-radius: 10px; background: #fff; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                    <img src="img/products/coffee3.png" alt="current" style="width: 100%; height: 100%; object-fit: cover;">
+                                    <div style="position: absolute; bottom: 0; left: 0; width: 100%; background: rgba(0,0,0,0.6); color: #fff; padding: 5px; font-size: 12px;">Değiştir</div>
+                                </div>
+                            </div>
+                            <div class="col-lg-8">
+                                <div class="form-group mb-20">
+                                    <label style="font-weight: 600; color: #555;">Ürün Adı</label>
+                                    <input type="text" value="Guatemala Antigua" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-20">
+                                        <label style="font-weight: 600; color: #555;">Fiyat (₺)</label>
+                                        <input type="text" value="310" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                    </div>
+                                    <div class="col-md-6 mb-20">
+                                        <label style="font-weight: 600; color: #555;">Stok Adedi</label>
+                                        <input type="number"  min="0" value="3" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer" style="background: #fff; padding: 20px 30px; border-top: 1px solid #eee;">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" style="background: #ccc; border: none; color: #333; margin-right: 10px;">İptal</button>
+                    <button type="button" class="btn btn-primary" style="background: #976986; border: none;">Değişiklikleri Kaydet</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="editProduct6" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+            <div class="modal-content" style="border-radius: 15px; border: none; overflow: hidden;">
+                <div class="modal-header" style="background: #976986; color: #fff; padding: 20px 30px;">
+                    <h5 class="modal-title" style="color: #fff; font-weight: 600;"><i class="fas fa-edit mr-2"></i> Ürün Düzenle: Sumatra Mandheling</h5>
+                    <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close" style="color: #fff; opacity: 1;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" style="padding: 40px; background: #f9f9f9;">
+                    <form>
+                        <div class="row">
+                            <div class="col-lg-4 text-center">
+                                <label style="font-weight: 600; color: #555; display: block; text-align: left;">Ürün Görseli</label>
+                                <div style="position: relative; width: 100%; height: 200px; border: 2px dashed #ddd; border-radius: 10px; background: #fff; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                    <img src="img/products/coffee6.png" alt="current" style="width: 100%; height: 100%; object-fit: cover;">
+                                    <div style="position: absolute; bottom: 0; left: 0; width: 100%; background: rgba(0,0,0,0.6); color: #fff; padding: 5px; font-size: 12px;">Değiştir</div>
+                                </div>
+                            </div>
+                            <div class="col-lg-8">
+                                <div class="form-group mb-20">
+                                    <label style="font-weight: 600; color: #555;">Ürün Adı</label>
+                                    <input type="text" value="Sumatra Mandheling" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-20">
+                                        <label style="font-weight: 600; color: #555;">Fiyat (₺)</label>
+                                        <input type="text" value="300" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                    </div>
+                                    <div class="col-md-6 mb-20">
+                                        <label style="font-weight: 600; color: #555;">Stok Adedi</label>
+                                        <input type="number" min="0" value="29" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer" style="background: #fff; padding: 20px 30px; border-top: 1px solid #eee;">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" style="background: #ccc; border: none; color: #333; margin-right: 10px;">İptal</button>
+                    <button type="button" class="btn btn-primary" style="background: #976986; border: none;">Değişiklikleri Kaydet</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="editProduct8" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+            <div class="modal-content" style="border-radius: 15px; border: none; overflow: hidden;">
+                <div class="modal-header" style="background: #976986; color: #fff; padding: 20px 30px;">
+                    <h5 class="modal-title" style="color: #fff; font-weight: 600;"><i class="fas fa-edit mr-2"></i> Ürün Düzenle: Hario V60 Set</h5>
+                    <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close" style="color: #fff; opacity: 1;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" style="padding: 40px; background: #f9f9f9;">
+                    <form>
+                        <div class="row">
+                            <div class="col-lg-4 text-center">
+                                <label style="font-weight: 600; color: #555; display: block; text-align: left;">Ürün Görseli</label>
+                                <div style="position: relative; width: 100%; height: 200px; border: 2px dashed #ddd; border-radius: 10px; background: #fff; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                    <img src="img/products/v60-1.webp" alt="current" style="width: 100%; height: 100%; object-fit: contain; padding: 10px;">
+                                    <div style="position: absolute; bottom: 0; left: 0; width: 100%; background: rgba(0,0,0,0.6); color: #fff; padding: 5px; font-size: 12px;">Değiştir</div>
+                                </div>
+                            </div>
+                            <div class="col-lg-8">
+                                <div class="form-group mb-20">
+                                    <label style="font-weight: 600; color: #555;">Ürün Adı</label>
+                                    <input type="text" value="Hario V60 Set" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-20">
+                                        <label style="font-weight: 600; color: #555;">Fiyat (₺)</label>
+                                        <input type="text" value="2.199" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                    </div>
+                                    <div class="col-md-6 mb-20">
+                                        <label style="font-weight: 600; color: #555;">Stok Adedi</label>
+                                        <input type="number" min="0" value="10" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer" style="background: #fff; padding: 20px 30px; border-top: 1px solid #eee;">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" style="background: #ccc; border: none; color: #333; margin-right: 10px;">İptal</button>
+                    <button type="button" class="btn btn-primary" style="background: #976986; border: none;">Değişiklikleri Kaydet</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="editProduct9" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+            <div class="modal-content" style="border-radius: 15px; border: none; overflow: hidden;">
+                <div class="modal-header" style="background: #976986; color: #fff; padding: 20px 30px;">
+                    <h5 class="modal-title" style="color: #fff; font-weight: 600;"><i class="fas fa-edit mr-2"></i> Ürün Düzenle: Chemex 6 Cups</h5>
+                    <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close" style="color: #fff; opacity: 1;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" style="padding: 40px; background: #f9f9f9;">
+                    <form>
+                        <div class="row">
+                            <div class="col-lg-4 text-center">
+                                <label style="font-weight: 600; color: #555; display: block; text-align: left;">Ürün Görseli</label>
+                                <div style="position: relative; width: 100%; height: 200px; border: 2px dashed #ddd; border-radius: 10px; background: #fff; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                    <img src="img/products/chemex4.jpg" alt="current" style="width: 100%; height: 100%; object-fit: contain; padding: 10px;">
+                                    <div style="position: absolute; bottom: 0; left: 0; width: 100%; background: rgba(0,0,0,0.6); color: #fff; padding: 5px; font-size: 12px;">Değiştir</div>
+                                </div>
+                            </div>
+                            <div class="col-lg-8">
+                                <div class="form-group mb-20">
+                                    <label style="font-weight: 600; color: #555;">Ürün Adı</label>
+                                    <input type="text" value="Chemex 6 Cups" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-20">
+                                        <label style="font-weight: 600; color: #555;">Fiyat (₺)</label>
+                                        <input type="text" value="2.799" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                    </div>
+                                    <div class="col-md-6 mb-20">
+                                        <label style="font-weight: 600; color: #555;">Stok Adedi</label>
+                                        <input type="number" min="0" value="3" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer" style="background: #fff; padding: 20px 30px; border-top: 1px solid #eee;">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" style="background: #ccc; border: none; color: #333; margin-right: 10px;">İptal</button>
+                    <button type="button" class="btn btn-primary" style="background: #976986; border: none;">Değişiklikleri Kaydet</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="editProduct10" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+            <div class="modal-content" style="border-radius: 15px; border: none; overflow: hidden;">
+                <div class="modal-header" style="background: #976986; color: #fff; padding: 20px 30px;">
+                    <h5 class="modal-title" style="color: #fff; font-weight: 600;"><i class="fas fa-edit mr-2"></i> Ürün Düzenle: Bialetti Moka Pot</h5>
+                    <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close" style="color: #fff; opacity: 1;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" style="padding: 40px; background: #f9f9f9;">
+                    <form>
+                        <div class="row">
+                            <div class="col-lg-4 text-center">
+                                <label style="font-weight: 600; color: #555; display: block; text-align: left;">Ürün Görseli</label>
+                                <div style="position: relative; width: 100%; height: 200px; border: 2px dashed #ddd; border-radius: 10px; background: #fff; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                                    <img src="img/products/mokapot1.jpg" alt="current" style="width: 100%; height: 100%; object-fit: contain; padding: 10px;">
+                                    <div style="position: absolute; bottom: 0; left: 0; width: 100%; background: rgba(0,0,0,0.6); color: #fff; padding: 5px; font-size: 12px;">Değiştir</div>
+                                </div>
+                            </div>
+                            <div class="col-lg-8">
+                                <div class="form-group mb-20">
+                                    <label style="font-weight: 600; color: #555;">Ürün Adı</label>
+                                    <input type="text" value="Bialetti Moka Pot" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-20">
+                                        <label style="font-weight: 600; color: #555;">Fiyat (₺)</label>
+                                        <input type="text" value="2.299" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                    </div>
+                                    <div class="col-md-6 mb-20">
+                                        <label style="font-weight: 600; color: #555;">Stok Adedi</label>
+                                        <input type="number" min="0" value="8" style="width: 100%; height: 45px; border: 1px solid #ddd; border-radius: 5px; padding: 0 15px;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer" style="background: #fff; padding: 20px 30px; border-top: 1px solid #eee;">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" style="background: #ccc; border: none; color: #333; margin-right: 10px;">İptal</button>
+                    <button type="button" class="btn btn-primary" style="background: #976986; border: none;">Değişiklikleri Kaydet</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/vendor/modernizr-3.5.0.min.js"></script>
+    <script src="js/vendor/jquery-3.6.0.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/slick.min.js"></script>
+    <script src="js/ajax-form.js"></script>
+    <script src="js/paroller.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/js_isotope.pkgd.min.js"></script>
+    <script src="js/imagesloaded.min.js"></script>
+    <script src="js/parallax.min.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.counterup.min.js"></script>
+    <script src="js/jquery.scrollUp.min.js"></script>
+    <script src="js/jquery.meanmenu.min.js"></script>
+    <script src="js/parallax-scroll.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/element-in-view.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
