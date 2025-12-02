@@ -115,47 +115,50 @@ git clone https://github.com/kullanici/hydra-roastery.git
 ```bash
 hydra_roastery/
 │
-├── css/
-│   └── style.css
+├── fontawesome/             # Font Awesome ikon dosyaları
 │
-├── js/
-│   └── main.js
+├── css/                     # Stil dosyaları
+│   └── style.css            # Genel proje stilleri (230KB)
 │
-├── img/                     # Tüm görseller
+├── js/                      # JavaScript dosyaları
+│   └── main.js              # Menü, slider, counter, scroll animasyonları
 │
-├── fontawesome/             # İkon kütüphanesi
+├── img/                     # Tüm görseller (ürün, banner, blog, ekip vb.)
 │
-├── index.html               # Ana sayfa
+├── .gitattributes           # Git yapılandırması
+├── LICENSE                  # Lisans dosyası
+│
+├── index.html               # Ana Sayfa
 ├── about.html               # Hakkımızda
-├── mission.html             # Marka hikayesi
+├── mission.html             # Misyon & Hikaye
 │
-├── services.html            # Hizmetler
+├── services.html            # Hizmetler - Genel
 ├── services-bea.html        # Bean Processing
-├── services-kavurma.html    # Kavurma
-├── services-tadim.html      # Tadım
+├── services-kavurma.html    # Kavurma Hizmeti
+├── services-tadim.html      # Tadım Hizmeti
 │
-├── shop.html                # Mağaza (kategori + filtre)
-├── shop-espresso.html
-├── shop-filtre.html
-├── shop-signature.html
-├── shop-ekipmanlar.html
+├── shop.html                # Mağaza (Kategori + Filtre)
+├── shop-ekipmanlar.html     # Kategori: Ekipmanlar
+├── shop-espresso.html       # Kategori: Espresso
+├── shop-filtre.html         # Kategori: Filtre Kahve
+├── shop-signature.html      # Kategori: Signature Roast
 │
-├── shop-details-berry.html
-├── shop-details-colombia.html
-├── shop-details-kenya.html
-├── shop-details-midnight.html
-├── shop-details-v60.html
+├── shop-details-berry.html      # Ürün Detay: Berry Blend
+├── shop-details-colombia.html   # Ürün Detay: Colombia
+├── shop-details-kenya.html      # Ürün Detay: Kenya AA
+├── shop-details-midnight.html   # Ürün Detay: Midnight Roast
+├── shop-details-v60.html        # Ürün Detay: V60 Set
 │
 ├── cart.html                # Sepet
-├── checkout.html            # Ödeme
-├── thank-you.html           # Sipariş tamamlandı
+├── checkout.html            # Ödeme Sayfası
+├── thank-you.html           # Sipariş Başarılı
 │
-├── blog.html                # Blog platformu
+├── blog.html                # Blog Listeleme
 ├── contact.html             # İletişim
 │
-├── admin.html               # Admin paneli
-├── admin-product-add.html   # Ürün ekleme
-├── admin-blog-add.html      # Blog ekleme
+├── admin.html               # Admin Panel Ana Ekran
+├── admin-blog-add.html      # Blog Ekleme Formu
+├── admin-product-add.html   # Ürün Ekleme Formu
 │
-├── mail.php                 # Form simülasyonu
-└── news-mail.php            # Newsletter simülasyonu
+├── mail.php                 # İletişim formu (Front-end post simülasyonu)
+└── news-mail.php            # Newsletter e-posta işleme (simülasyon)
