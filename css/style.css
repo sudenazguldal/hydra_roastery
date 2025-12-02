@@ -11376,32 +11376,47 @@ color: #fff;
     }
 
     .bakix-details-tab ul {
-        display: flex;
-        flex-direction: column; /* Alt alta diz */
-        border-bottom: none; /* Çizgiyi kaldır */
+        display: flex !important;
+        flex-direction: row !important;  /* Yan yana diz */
+        flex-wrap: nowrap !important;    /* Asla alt satıra düşürme */
+        overflow-x: auto !important;     /* Taşarsa kaydırma çubuğu çıksın */
+        -webkit-overflow-scrolling: touch; /* Mobilde akıcı kaydırma sağlar */
+        border-bottom: 2px solid #e1e1e1 !important;
+        padding-bottom: 0px;
+        justify-content: flex-start !important; /* Sola yasla */
     }
 
     .bakix-details-tab ul li {
-        margin: 0 0 10px 0 !important; /* Altına boşluk ver */
-        width: 100%; /* Tam genişlik yap */
+        flex: 0 0 auto;  /* Genişliği içeriği kadar olsun, sıkışmasın */
+        width: auto !important; 
+        margin-right: 25px !important; /* Aralarına boşluk koy */
+        margin-bottom: 0 !important;
     }
 
     .bakix-details-tab ul li a {
         display: block;
-        background: #f4f4f4; /* Hafif gri zemin */
-        padding: 15px !important;
-        border-radius: 5px;
-        text-align: center;
+        background: transparent !important; /* Arka plan şeffaf kalsın */
+        padding: 10px 0 !important; /* Dikey boşluk */
+        text-align: left;
+        white-space: nowrap; /* Yazı asla alt satıra geçmesin */
+        border-radius: 0;
     }
 
     .bakix-details-tab ul li a.active {
-        background: #976986; /* Aktif olunca Mor olsun */
-        color: #fff !important;
+        background: transparent !important;
+        color: #976986 !important;
+        position: relative;
     }
     
-    /* Aktif çizgisini gizle (çünkü buton yaptık) */
-    .bakix-details-tab ul li a.active:before {
-        display: none !important;
+   .bakix-details-tab ul li a.active:before {
+        display: block !important; /* Çizgiyi göster */
+        position: absolute;
+        bottom: -2px;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        content: "";
+        background: #976986;
     }
 
     .tech-table, .tech-table tbody, .tech-table tr, .tech-table td, .tech-table th {
