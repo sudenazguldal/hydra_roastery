@@ -11355,6 +11355,82 @@ color: #fff;
         padding: 10px; /* Kenarlardan biraz pay bırak, ferah dursun */
         background: #fff; /* Arka planı beyaz yap, PNG'ler temiz dursun */
     }
+
+
+    /* --- MOBİLDE ÜRÜN RESMİ DÜZELTMESİ --- */
+    .shop-thumb-tab {
+        display: none !important; 
+    }
+    
+    /* Büyük resmi ortala ve düzelt */
+    .product-details-img {
+        margin-right: 0 !important; /* O sağdaki boşluğu sil */
+        margin-bottom: 20px;
+    }
+    
+    .product-large-img img {
+        width: 100% !important;
+        height: auto !important;
+        object-fit: contain; /* Resmi kesmeden sığdır */
+        max-height: 400px; /* Çok uzun olmasın */
+    }
+
+    .bakix-details-tab ul {
+        display: flex;
+        flex-direction: column; /* Alt alta diz */
+        border-bottom: none; /* Çizgiyi kaldır */
+    }
+
+    .bakix-details-tab ul li {
+        margin: 0 0 10px 0 !important; /* Altına boşluk ver */
+        width: 100%; /* Tam genişlik yap */
+    }
+
+    .bakix-details-tab ul li a {
+        display: block;
+        background: #f4f4f4; /* Hafif gri zemin */
+        padding: 15px !important;
+        border-radius: 5px;
+        text-align: center;
+    }
+
+    .bakix-details-tab ul li a.active {
+        background: #976986; /* Aktif olunca Mor olsun */
+        color: #fff !important;
+    }
+    
+    /* Aktif çizgisini gizle (çünkü buton yaptık) */
+    .bakix-details-tab ul li a.active:before {
+        display: none !important;
+    }
+
+    .tech-table, .tech-table tbody, .tech-table tr, .tech-table td, .tech-table th {
+        display: block; /* Tablo özelliğini kapat, blok yap */
+        width: 100%;
+    }
+
+    .tech-table tr {
+        margin-bottom: 20px;
+        border: 1px solid #eee;
+        border-radius: 10px;
+        padding: 15px;
+        background: #fff;
+    }
+
+    .tech-table th {
+        width: 100%; /* Başlık tam satır olsun */
+        padding-bottom: 5px;
+        border-bottom: 1px dashed #eee;
+        margin-bottom: 10px;
+        color: #2c2c2c;
+    }
+    
+    .tech-table td {
+        padding-top: 5px;
+    }
 }
 
-/* --- MOBİLDE ÜRÜN GÖRSELLERİNİ DÜZELT (Tamamını Göster) --- */
+
+
+
+
