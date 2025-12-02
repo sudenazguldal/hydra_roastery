@@ -11304,3 +11304,57 @@ color: #fff;
     background: #fffdf9; 
     cursor: pointer;
 }
+
+/*mobil i.in dizayn*/
+
+/* --- MOBİL DÜZENLEMELER (RESPONSIVE) --- */
+@media (max-width: 767px) {
+    
+    /* 1. Boşlukları Azalt */
+    .pt-120 { padding-top: 60px !important; }
+    .pb-120 { padding-bottom: 60px !important; }
+    .pt-100 { padding-top: 50px !important; }
+    .pb-100 { padding-bottom: 50px !important; }
+
+    /* 2. Başlıkları Küçült */
+    h1 { font-size: 32px !important; }
+    h2 { font-size: 28px !important; }
+    .section-title h2 { font-size: 30px !important; }
+    .breadcrumb-title h2 { font-size: 36px !important; }
+
+    /* 3. Ürün Resimlerini Telefona Göre Ayarla */
+    .product-card-minimal .product-thumb img {
+        height: 250px !important; /* 350px çok uzundu, kısalttık */
+    }
+    
+    /* 4. Sidebar (Menü) Arasını Aç */
+    .sidebar-widget {
+        margin-top: 50px;
+        border-top: 1px solid #eee;
+        padding-top: 30px;
+    }
+
+    /* 5. Hakkımızda / Misyon Resimlerini Düzelt */
+    .main-img-box {
+        height: 300px !important; /* 500px telefona sığmaz */
+        border-radius: 20px !important; /* O garip şekli normale çevir */
+    }
+    .floating-img-card {
+        display: none; /* Mobilde o küçük yüzen resmi gizle, kalabalık etmesin */
+    }
+    
+    /* 6. Sayaçları Alt Alta Diz */
+    .counter-box {
+        margin-bottom: 40px;
+    }
+
+    .product-card-minimal .product-thumb img {
+        height: auto !important; /* Sabit yüksekliği iptal et, kendi boyunu alsın */
+        max-height: 300px !important; /* Ama çok da uzamasın, bir sınır koyalım */
+        object-fit: contain !important; /* KESİNLİKLE KESME, tamamını sığdır */
+        padding: 10px; /* Kenarlardan biraz pay bırak, ferah dursun */
+        background: #fff; /* Arka planı beyaz yap, PNG'ler temiz dursun */
+    }
+}
+
+/* --- MOBİLDE ÜRÜN GÖRSELLERİNİ DÜZELT (Tamamını Göster) --- */
