@@ -11308,97 +11308,94 @@ color: #fff;
 /*mobil i.in dizayn*/
 
 /* --- MOBİL DÜZENLEMELER (RESPONSIVE) --- */
+/* --- MOBİL DÜZELTMELERİ (GARANTİLİ SÜRÜM) --- */
 @media (max-width: 767px) {
-    
-    /* 1. Boşlukları Azalt */
+
+    /* 1. BOŞLUKLARI VE BAŞLIKLARI DÜZELT */
     .pt-120 { padding-top: 60px !important; }
     .pb-120 { padding-bottom: 60px !important; }
     .pt-100 { padding-top: 50px !important; }
     .pb-100 { padding-bottom: 50px !important; }
-
-    /* 2. Başlıkları Küçült */
     h1 { font-size: 32px !important; }
     h2 { font-size: 28px !important; }
     .section-title h2 { font-size: 30px !important; }
     .breadcrumb-title h2 { font-size: 36px !important; }
 
-    /* 3. Ürün Resimlerini Telefona Göre Ayarla */
-    .product-card-minimal .product-thumb img {
-        height: 250px !important; /* 350px çok uzundu, kısalttık */
-    }
-    
-    /* 4. Sidebar (Menü) Arasını Aç */
-    .sidebar-widget {
-        margin-top: 50px;
-        border-top: 1px solid #eee;
-        padding-top: 30px;
+    /* 2. ÜRÜN RESİMLERİ SIRALAMASI (Büyük Üste, Küçükler Alta) */
+    .col-xl-7 {
+        display: flex;
+        flex-direction: column;
     }
 
-    /* 5. Hakkımızda / Misyon Resimlerini Düzelt */
-    .main-img-box {
-        height: 300px !important; /* 500px telefona sığmaz */
-        border-radius: 20px !important; /* O garip şekli normale çevir */
-    }
-    .floating-img-card {
-        display: none; /* Mobilde o küçük yüzen resmi gizle, kalabalık etmesin */
-    }
-    
-    /* 6. Sayaçları Alt Alta Diz */
-    .counter-box {
-        margin-bottom: 40px;
-    }
-
-    .product-card-minimal .product-thumb img {
-        height: auto !important; /* Sabit yüksekliği iptal et, kendi boyunu alsın */
-        max-height: 300px !important; /* Ama çok da uzamasın, bir sınır koyalım */
-        object-fit: contain !important; /* KESİNLİKLE KESME, tamamını sığdır */
-        padding: 10px; /* Kenarlardan biraz pay bırak, ferah dursun */
-        background: #fff; /* Arka planı beyaz yap, PNG'ler temiz dursun */
-    }
-
-
-    /* --- MOBİLDE ÜRÜN RESMİ DÜZELTMESİ --- */
-    .shop-thumb-tab {
-        display: none !important; 
-    }
-    
-    /* Büyük resmi ortala ve düzelt */
     .product-details-img {
-        margin-right: 0 !important; /* O sağdaki boşluğu sil */
+        width: 100% !important;
+        margin-right: 0 !important;
         margin-bottom: 20px;
+        order: 1; /* Büyük resim en üstte */
     }
-    
+
     .product-large-img img {
         width: 100% !important;
         height: auto !important;
-        object-fit: contain; /* Resmi kesmeden sığdır */
-        max-height: 400px; /* Çok uzun olmasın */
+        max-height: 400px; /* Çok uzamasın */
+        object-fit: contain; /* Resmi kesme, sığdır */
     }
 
+    .shop-thumb-tab {
+        display: block !important; /* GİZLEME YOK! GÖRÜNSÜN */
+        width: 100% !important;
+        margin-top: 0;
+        order: 2; /* Küçükler altta */
+    }
+
+    .shop-thumb-tab .nav {
+        display: flex;
+        flex-direction: row;      /* Yan yana */
+        justify-content: center;  /* Ortala */
+        gap: 10px;
+        flex-wrap: nowrap;
+    }
+
+    .shop-thumb-tab .nav-item {
+        width: 80px !important;   /* Sabit boyut */
+        flex-shrink: 0;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .shop-thumb-tab .nav-link img {
+        width: 100% !important;
+        height: 80px !important;
+        object-fit: cover;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+    }
+
+    /* 3. SEKMELER (YAN YANA KAYDIRMALI) */
     .bakix-details-tab ul {
         display: flex !important;
-        flex-direction: row !important;  /* Yan yana diz */
-        flex-wrap: nowrap !important;    /* Asla alt satıra düşürme */
-        overflow-x: auto !important;     /* Taşarsa kaydırma çubuğu çıksın */
-        -webkit-overflow-scrolling: touch; /* Mobilde akıcı kaydırma sağlar */
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important; /* Sağa kaydırma */
+        -webkit-overflow-scrolling: touch;
         border-bottom: 2px solid #e1e1e1 !important;
         padding-bottom: 0px;
-        justify-content: flex-start !important; /* Sola yasla */
+        justify-content: flex-start !important;
     }
 
     .bakix-details-tab ul li {
-        flex: 0 0 auto;  /* Genişliği içeriği kadar olsun, sıkışmasın */
+        flex: 0 0 auto;
         width: auto !important; 
-        margin-right: 25px !important; /* Aralarına boşluk koy */
+        margin-right: 25px !important;
         margin-bottom: 0 !important;
     }
 
     .bakix-details-tab ul li a {
         display: block;
-        background: transparent !important; /* Arka plan şeffaf kalsın */
-        padding: 10px 0 !important; /* Dikey boşluk */
+        background: transparent !important;
+        padding: 10px 0 !important;
         text-align: left;
-        white-space: nowrap; /* Yazı asla alt satıra geçmesin */
+        white-space: nowrap;
         border-radius: 0;
     }
 
@@ -11408,8 +11405,8 @@ color: #fff;
         position: relative;
     }
     
-   .bakix-details-tab ul li a.active:before {
-        display: block !important; /* Çizgiyi göster */
+    .bakix-details-tab ul li a.active:before {
+        display: block !important;
         position: absolute;
         bottom: -2px;
         left: 0;
@@ -11419,8 +11416,9 @@ color: #fff;
         background: #976986;
     }
 
+    /* 4. TABLO DÜZENİ (KART GÖRÜNÜMÜ) */
     .tech-table, .tech-table tbody, .tech-table tr, .tech-table td, .tech-table th {
-        display: block; /* Tablo özelliğini kapat, blok yap */
+        display: block;
         width: 100%;
     }
 
@@ -11433,7 +11431,7 @@ color: #fff;
     }
 
     .tech-table th {
-        width: 100%; /* Başlık tam satır olsun */
+        width: 100%;
         padding-bottom: 5px;
         border-bottom: 1px dashed #eee;
         margin-bottom: 10px;
@@ -11443,8 +11441,20 @@ color: #fff;
     .tech-table td {
         padding-top: 5px;
     }
+    
+    /* Diğer Mobil Ayarlar */
+    .sidebar-widget { margin-top: 50px; border-top: 1px solid #eee; padding-top: 30px; }
+    .main-img-box { height: 300px !important; border-radius: 20px !important; }
+    .floating-img-card { display: none; }
+    .counter-box { margin-bottom: 40px; }
+    .product-card-minimal .product-thumb img {
+        height: auto !important;
+        max-height: 300px !important;
+        object-fit: contain !important;
+        padding: 10px;
+        background: #fff;
+    }
 }
-
 
 
 
