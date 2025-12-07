@@ -610,39 +610,82 @@ new WOW().init();
 			}
 		});
 	}
-	
-
-})(jQuery);
 
 
-
-/* --- KESİN ÇÖZÜM SAYAÇ KODU --- */
+	/* --- sayacı çözen kod  --- */
 (function ($) {
     "use strict";
 
     var counted = 0;
     $(window).scroll(function() {
-        var oTop = $('#stats').offset().top - window.innerHeight;
-        if (counted == 0 && $(window).scrollTop() > oTop) {
-            $('.counter').each(function() {
-                var $this = $(this),
-                    countTo = $this.attr('data-count');
-                $({ countNum: $this.text() }).animate({
-                        countNum: countTo
-                    },
-                    {
-                        duration: 2000, // 2 Saniyede sayar
-                        easing: 'swing',
-                        step: function() {
-                            $this.text(Math.floor(this.countNum));
+        // ÖNCE KONTROL: #stats id'li element sayfada var mı? mobilde hata verdiği için
+        var $stats = $('#stats');
+        
+        if ($stats.length > 0) { // Eğer element varsa işlem yap
+            var oTop = $stats.offset().top - window.innerHeight;
+            if (counted == 0 && $(window).scrollTop() > oTop) {
+                $('.counter').each(function() {
+                    var $this = $(this),
+                        countTo = $this.attr('data-count');
+                    $({ countNum: $this.text() }).animate({
+                            countNum: countTo
                         },
-                        complete: function() {
-                            $this.text(this.countNum);
-                        }
-                    });
-            });
-            counted = 1;
+                        {
+                            duration: 2000, 
+                            easing: 'swing',
+                            step: function() {
+                                $this.text(Math.floor(this.countNum));
+                            },
+                            complete: function() {
+                                $this.text(this.countNum);
+                            }
+                        });
+                });
+                counted = 1;
+            }
+        }
+    });
+
+})
+})(jQuery);
+
+	/* --- sayacı çözen kod  --- */
+(function ($) {
+    "use strict";
+
+    var counted = 0;
+    $(window).scroll(function() {
+        // ÖNCE KONTROL: #stats id'li element sayfada var mı? mobilde hata verdiği için
+        var $stats = $('#stats');
+        
+        if ($stats.length > 0) { // Eğer element varsa işlem yap
+            var oTop = $stats.offset().top - window.innerHeight;
+            if (counted == 0 && $(window).scrollTop() > oTop) {
+                $('.counter').each(function() {
+                    var $this = $(this),
+                        countTo = $this.attr('data-count');
+                    $({ countNum: $this.text() }).animate({
+                            countNum: countTo
+                        },
+                        {
+                            duration: 2000, 
+                            easing: 'swing',
+                            step: function() {
+                                $this.text(Math.floor(this.countNum));
+                            },
+                            complete: function() {
+                                $this.text(this.countNum);
+                            }
+                        });
+                });
+                counted = 1;
+            }
         }
     });
 
 })(jQuery);
+
+
+
+
+

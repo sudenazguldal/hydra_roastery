@@ -1,0 +1,193 @@
+/* --- footer css --- */
+.footer-bg {
+    background: #1a1a1a;
+    color: #ccc;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-top {
+    background-color: #976986;
+    padding-top: 60px;
+    padding-bottom: 40px;
+}
+
+/* --- logo ve iletişim kısmı --- */
+.footer-logo img {
+    max-width: 150px;
+    margin-bottom: 10px;
+}
+
+.footer-contact-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 10;
+}
+
+.footer-contact-list li {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: flex-start; /* ikon ile metni hizalar */
+}
+
+.footer-icon {
+    margin-right: 10px;
+    margin-top: 5px;
+    color: #fff;
+}
+
+.footer-link {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-link:hover {
+    color: #ffdbf2; 
+}
+
+/* --- sosyal medya--- */
+.footer-social-area {
+    margin-top: 25px;
+}
+
+.footer-social-title {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #ffdbf2;
+}
+
+/* --- başlıklar --- */
+.widget-title h2 {
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    
+}
+
+/* --- linkler --- */
+.quick-links {
+    list-style: none;
+    padding: 0;
+}
+
+.quick-links li {
+    margin-bottom: 10px;
+}
+
+.quick-links a {
+    color: #ffdbf2;
+    text-decoration: none;
+}
+
+/* --- ders bilgileri olan kısım--- */
+.course-info {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #ffdbf2;
+}
+
+.course-info p {
+    margin-bottom: 10px;
+}
+
+.github-link {
+    color: #fff;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.course-details-border {
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 10px;
+    margin-top: 10px;
+}
+
+.course-name {
+    color: #fff;
+    font-weight: 500;
+}
+
+.course-term {
+    font-weight: normal;
+    font-size: 13px;
+    display: block; /* alt satıra geçmesi için */
+}
+
+/* --- form alanı --- */
+.form-desc {
+    color: #ffdbf2;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.footer-input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-size: 13px;
+}
+
+.footer-textarea {
+    height: 70px;
+}
+
+.footer-btn {
+    background: #3a2532 ;
+    color: #fff;
+    padding: 8px 25px;
+    border-radius: 5px;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.footer-btn:hover {
+    background: #444;
+}
+
+/* --- copyright alanı --- */
+.copyright-wrap {
+    background: #7a526b;
+    padding: 20px 0;
+}
+
+.copyright-text {
+    color: #fff;
+    margin: 0;
+}
+
+/* başlıklarla kutular arası mesafe */
+.footer-widget .f-widget-title,
+.footer-widget .widget-title {
+    margin-bottom: 10px !important; /* */
+    padding-bottom: 5 !important;
+}
+
+/*  */
+.footer-widget .f-widget-title h2,
+.footer-widget .widget-title h2 {
+    margin-bottom: 5 !important;
+    padding-bottom: 5 !important;
+    margin-top: 0 !important;
+}

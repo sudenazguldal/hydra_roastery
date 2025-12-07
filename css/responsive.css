@@ -1026,9 +1026,7 @@ border: 1px solid #000;
     font-size: 15px;
     font-weight: 600;
 }
-.mean-container .mean-nav ul li li a:first-child,.menu .sub-menu li:last-child {
-  /*  border: none;*/
-}
+
 .menu .sub-menu li, .menu .children li {
     border-bottom: 1px solid rgba(217, 217, 217, 0.5);
 }
@@ -1444,9 +1442,7 @@ margin-top: 0;
     font-size: 15px;
     font-weight: 600;
 }
-.mean-container .mean-nav ul li li a:first-child,.menu .sub-menu li:last-child {
-    /*border: none;*/
-    }
+
 .menu .sub-menu li, .menu .children li {
     border-bottom: 1px solid rgba(217, 217, 217, 0.5);
 }
@@ -1775,9 +1771,7 @@ border: 1px solid #000;
         width: 100%;
     }
     
-    .counter-area {
-   
-}
+    
 
     .single-counter {
    margin-bottom: 30px;
@@ -2517,4 +2511,5 @@ padding-top: 60px;
     .button-group button {
     margin: 0 2px;
 
+}
 }
