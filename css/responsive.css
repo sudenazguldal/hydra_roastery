@@ -2513,3 +2513,45 @@ padding-top: 60px;
 
 }
 }
+
+/* bazı bilgisayarlarda hesader sıkıntı çıakrıyor*/
+@media (min-width: 992px) and (max-width: 1450px) {
+    
+    /* Konteyneri biraz genişletiyoruz ki sığmak için yer açılsın */
+    .container {
+        max-width: 98% !important; 
+    }
+
+    /* Menü maddelerini birbirine yaklaştır */
+    .main-menu ul li {
+        margin-left: 5px !important; 
+        margin-right: 5px !important;
+    }
+
+    /* Menü yazılarını küçült */
+    .main-menu ul li a {
+        font-size: 13px !important; 
+    }
+
+    /* Logoyu daralt (Menüye yer kalsın) */
+    .logo img {
+        max-width: 110px !important;
+    }
+    
+    /*  Logoyu kapsayan sütunu biraz daralt, menüye yer ver */
+    .col-xl-2 {
+        flex: 0 0 10%;
+        max-width: 10%;
+    }
+    .col-xl-8 {
+        flex: 0 0 75%;
+        max-width: 75%;
+    }
+    
+    /* Sağdaki butonu küçült */
+    .second-header-btn .btn {
+        padding: 10px 15px !important;
+        font-size: 11px !important;
+        letter-spacing: 0;
+    }
+}

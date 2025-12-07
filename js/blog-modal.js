@@ -119,7 +119,7 @@ $(document).ready(function() {
         
         duyurular = JSON.parse(storedData);
         // Eğer localstorage'da veri varsa ama 6 tane değilse default'u kullan
-        if(duyurular.length < 6) { 
+        if(duyurular.length === 0)  { 
              duyurular = defaultData;
              localStorage.setItem('hydra_duyurular', JSON.stringify(defaultData));
         }

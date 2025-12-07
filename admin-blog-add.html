@@ -147,11 +147,11 @@
                                     </div>
                                     <div class="col-md-6 mb-3">
                                         <label>Tarih</label>
-                                        <input type="text" id="p_date" class="form-control"
-                                            placeholder="Örn: 15 OCAK 2026" required>
+                                        <input type="date" id="p_date" class="form-control"
+                                           required>
                                     </div>
 
-                                    <div class="col-md-6 mb-3">
+                                    <div class="col-lg-12 mb-30">
                                         <label>Medya Türü</label>
                                         <select id="p_type" class="form-control">
                                             <option value="image">Resim</option>
@@ -159,10 +159,25 @@
                                             <option value="youtube">YouTube</option>
                                         </select>
                                     </div>
-                                    <div class="col-md-6 mb-3">
-                                        <label>Dosya Yolu / Link</label>
-                                        <input type="text" id="p_source" class="form-control"
-                                            placeholder="img/blog/resim.jpg" required>
+                                    <div class="col-lg-12 mb-30">
+                                        <label
+                                            style="font-weight: 600; color: #555; display: block; margin-bottom: 10px;">Ürün
+                                            Fotoğrafı</label>
+                                        <div class="file-upload-box"
+                                            style="border: 2px dashed #976986; padding: 40px; text-align: center; border-radius: 10px; background: #fdf2f8; cursor: pointer; position: relative;">
+                                            <i class="fas fa-camera" id="uploadIcon"
+                                                style="font-size: 40px; color: #976986; margin-bottom: 15px;"></i>
+                                            <p id="uploadText" style="margin-bottom: 0; color: #777;">Fotoğrafı buraya
+                                                sürükleyin veya seçin</p>
+                                            <p style="font-size: 12px; color: #999;">Format: JPG, PNG (Max 5MB)</p>
+                                            <input type="file" id="fileInput"
+                                                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer;">
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-12 mb-30" id="urlContainer">
+                                        <label style="font-weight: 600; color: #555;">Video Linki</label>
+                                        <input type="text" id="p_source_url" class="form-control" placeholder="Örn: https://www.youtube.com/embed/VIDEO_ID">
+                                        <small class="text-muted">YouTube videosunun 'embed' linkini yapıştırın.</small>
                                     </div>
 
                                     <div class="col-12 mb-3">
@@ -201,6 +216,7 @@
                                                 görünmez.</small>
                                         </div>
                                     </div>
+
 
                                     <div class="col-12">
                                         <button type="submit" class="btn btn-primary w-100"
@@ -379,8 +395,10 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
     <script src="js/admin-charts.js"></script>
+    <script src="js/add-blog.js"></script>
 
 
+      
 </body>
 
 </html>

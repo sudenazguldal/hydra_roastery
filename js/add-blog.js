@@ -1,65 +1,75 @@
-$('#addAnnouncementForm').on('submit', function(e) {
-            e.preventDefault();
+document.addEventListener('DOMContentLoaded', function() {
 
-            //  kullanıcının girdiği temiz verileri alır
-            var title = $('#p_title').val();
-            var date = $('#p_date').val();
-            var type = $('#p_type').val();
-            var source = $('#p_source').val();
-            var shortDesc = $('#p_shortDesc').val();
+    const form = document.getElementById('addAnnouncementForm');
+
+    // Eğer bu sayfada form yoksa (başka sayfada js çağrıldıysa) hata vermesin diye durduruyoruz.
+    if (!form) return; 
+
+    // Formun gönderilmesini (sayfa yenilemesini) engelle ve sahte başarı mesajı ver
+    form.addEventListener('submit', function(e) {
+        e.preventDefault(); // Sayfanın yenilenmesini durdurur
+
+        // Sanki bir işlem yapıyormuş gibi 1 saniye bekle (Opsiyonel havalı efekt)
+        const btn = document.querySelector('button[type="submit"]');
+        const originalText = btn.innerText;
+        btn.innerText = "İşleniyor...";
+        btn.disabled = true;
+
+        setTimeout(function() {
+            // Başarı mesajı
+            alert('BAŞARILI! Duyuru sisteme işlendi. (Not: Veritabanı bağlantısı olmadığı için değişiklikler canlıya yansımaz)');
             
-            var fullDesc = $('#p_fullDesc').val(); 
-            var boxTitle = $('#p_boxTitle').val(); 
-            var boxContent = $('#p_boxContent').val(); 
-
-          
+            // Formu temizle
+            form.reset();
             
-            // Satır başlarını <br> etiketiyle değiştiriyoruz paragraf olsun diye
-            var generatedHTML = `<p>${fullDesc.replace(/\n/g, '<br>')}</p>`;
-
-            // Eğer pembe kutu alanları doldurulduysa, pembe kutu hmtl kodunu ekle
-            if (boxTitle && boxContent) {
-                generatedHTML += `
-                <div style="background: #faf4f8; padding: 20px; border-radius: 10px; margin: 20px 0; border-left: 3px solid #976986; display: flex; flex-direction: column; justify-content: center; min-height: 80px;">
-                    <strong style="color: #976986;">${boxTitle}:</strong>
-                    <span>${boxContent}</span>
-                </div>`;
+            // Dosya yükleme alanını sıfırla
+            const uploadText = document.getElementById('uploadText');
+            const uploadIcon = document.getElementById('uploadIcon');
+            
+            if(uploadText) {
+                uploadText.innerText = "Dosyayı buraya sürükleyin veya seçin";
+                uploadText.style.color = "#777";
+            }
+            if(uploadIcon) {
+                uploadIcon.className = "fas fa-cloud-upload-alt";
+                uploadIcon.style.color = "#976986";
             }
 
-            // Veriyi paketle 
-            var image = source; 
-            if(type === 'video' || type === 'youtube') {
-                image = 'img/blog/latte-art.jpg'; // Video ise varsayılan kapak
-            }
+            // Butonu eski haline getir
+            btn.innerText = originalText;
+            btn.disabled = false;
+        }, 800);
+    });
 
-            var newPost = {
-                id: Date.now(),
-                title: title,
-                date: date,
-                type: type,
-                source: source,
-                image: image,
-                shortDesc: shortDesc,
-                htmlContent: generatedHTML // üretilen hmtl kodu burda
-            };
-
-            //LocalStorage'a kayıt et
-            var existingPosts = localStorage.getItem('hydra_duyurular');
-            var posts = [];
-            if (existingPosts) posts = JSON.parse(existingPosts);
-            
-            posts.unshift(newPost); // en başa eklemek için
-            localStorage.setItem('hydra_duyurular', JSON.stringify(posts));
-
-            alert('Duyuru başarıyla yayınlandı!');
-            window.location.href = 'blog.html';
-        });
-
-        // eklenenleri silmek için sıfırlama butonu
-        $('#resetBtn').on('click', function() {
-            if(confirm('Tüm eklenen duyurular silinecek. Emin misiniz?')) {
-                localStorage.removeItem('hydra_duyurular');
-                alert('Sıfırlandı!');
-                window.location.href = 'blog.html';
+    // Dosya seçildiğinde ismi gösterme (Görseli düzeltir)
+    const fileInput = document.getElementById('fileInput');
+    if(fileInput) {
+        fileInput.addEventListener('change', function () {
+            if (this.files && this.files[0]) {
+                var fileName = this.files[0].name;
+                var textElement = document.getElementById('uploadText');
+                var iconElement = document.getElementById('uploadIcon');
+                
+                textElement.innerText = "Seçilen: " + fileName;
+                textElement.style.color = "#27ae61";
+                textElement.style.fontWeight = "bold";
+                
+                iconElement.className = "fas fa-check-circle";
+                iconElement.style.color = "#27ae61";
             }
         });
+    }
+
+    // Temizle butonu da çalışıyormuş gibi yapsın
+    const resetBtn = document.getElementById('resetBtn');
+    if(resetBtn) {
+        resetBtn.addEventListener('click', function() {
+            if(confirm('Formu temizlemek istediğinize emin misiniz?')) {
+                form.reset();
+                document.getElementById('uploadText').innerText = "Dosyayı buraya sürükleyin veya seçin";
+                document.getElementById('uploadIcon').className = "fas fa-cloud-upload-alt";
+            }
+        });
+    }
+
+});
